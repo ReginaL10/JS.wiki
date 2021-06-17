@@ -10,3 +10,7 @@ index2 <html> <html><Body> script
 </head>
 <body>
 <img src="https://umdesenvolvedoriniciante.com/wp-content/uploads/2019/06/Melhores-Sites-Para-Baixar-Imagens-Gratuitas-pixabay-1024x683.jpeg"/>
+<meta width=rigth"300px" width= left"200px";
+</body>
+<
+
